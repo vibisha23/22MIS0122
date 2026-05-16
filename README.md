@@ -1,20 +1,6 @@
-# Vibisha Abhirami V Portfolio
+# Campus Notification Platform
 
-A formal dark-themed portfolio website for Vibisha Abhirami V, built with React, TypeScript, and Vite.
-
-## Live Site
-
-https://vibisha23.github.io/portfolio/
-
-## Sections
-
-- Hero introduction
-- About
-- Areas of interest
-- Technical skills
-- Featured projects
-- Education and certifications
-- Contact
+Full-stack campus notification project with a reusable logging middleware, backend priority inbox API, React frontend, and staged system design notes.
 
 ## Tech Stack
 
@@ -22,17 +8,21 @@ https://vibisha23.github.io/portfolio/
 - TypeScript
 - Vite
 - CSS
-- GitHub Pages
+- Node.js HTTP backend
 
 ## Run Locally
 
 ```bash
 npm install
+npm run dev:backend
 npm run dev
 ```
+
+Set `EVALUATION_ACCESS_TOKEN` before starting the backend so it can call the protected notification and log APIs.
 
 ## Build
 
 ```bash
 npm run build
+npm run test:backend
 ```

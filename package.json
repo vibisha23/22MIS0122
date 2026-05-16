@@ -1,10 +1,13 @@
 {
-  "name": "vibisha-portfolio",
+  "name": "campus-notification-platform",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite --host 127.0.0.1",
+    "dev:frontend": "vite --host 127.0.0.1",
+    "dev:backend": "node notification_app_be/src/server.js",
+    "test:backend": "node --test notification_app_be/test/*.test.js",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
