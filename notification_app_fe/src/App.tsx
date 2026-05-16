@@ -34,6 +34,10 @@ function App() {
   const fetchPriorityNotifications = useCallback(async () => {
     setState((current) => ({ status: 'loading', data: current.data, error: '' }))
     try {
+      if (window.location.hostname.endsWith('github.io')) {
+        throw new Error('Live priority data requires the local backend. Run npm.cmd run dev:backend and open http://127.0.0.1:5173 for the API demo.')
+      }
+
       const response = await fetch(`/api/priority-notifications?limit=${limit}`)
       const body = await response.json()
       if (!response.ok) throw new Error(body.error || 'Unable to load priority notifications')
